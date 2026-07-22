@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import logo from '../../assets/logo.png';
-import leftSide from '../../assets/leftSide.png';
+import logo from './assets/logo.png';
+import leftSide from './assets/leftSide.png';
 
 export default function App() {
   const [showPassword, setShowPassword] = useState(false);
