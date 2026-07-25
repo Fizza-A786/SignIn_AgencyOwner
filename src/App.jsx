@@ -125,7 +125,7 @@ export default function App() {
                       key={role.id}
                       type="button"
                       onClick={() => setSelectedRole(role.id)}
-                      className={`box-border flex flex-col justify-center items-center p-[10px_16px] gap-[10px] w-[112px] h-[68px] rounded-[20px] transition-all duration-200 select-none shadow-[0px_1px_2px_rgba(0,0,0,0.05)] cursor-pointer hover:scale-[1.03] active:scale-[0.97] ${isSelected ? 'text-white' : 'text-[#484848]'}`}
+                      className={`box-border flex flex-col justify-center items-center p-[10px_16px] gap-[10px] w-[112px] h-[68px] rounded-[20px] transition-all duration-200 select-none shadow-[0px_1px_2px_rgba(0,0,0,0.05)] cursor-pointer hover:scale-[1.03] active:scale-[0.97] text-[#484848]`}
                       style={
                         isSelected
                           ? {
@@ -141,7 +141,7 @@ export default function App() {
                       <div className="w-[22px] h-[22px] flex items-center justify-center transition-transform duration-200 group-hover:scale-110">
                         {role.icon}
                       </div>
-                      <span className={`w-full text-[11px] font-bold leading-[14px] text-center truncate ${isSelected ? 'text-white' : 'text-[#484848]'}`}>
+                      <span className={`w-full text-[11px] font-bold leading-[14px] text-center truncate text-[#484848]`}>
                         {role.label}
                       </span>
                     </button>
@@ -158,7 +158,7 @@ export default function App() {
                       key={role.id}
                       type="button"
                       onClick={() => setSelectedRole(role.id)}
-                      className={`box-border flex flex-col justify-center items-center p-[10px_16px] gap-[10px] w-[112px] h-[68px] rounded-[20px] transition-all duration-200 select-none shadow-[0px_1px_2px_rgba(0,0,0,0.05)] cursor-pointer hover:scale-[1.03] active:scale-[0.97] ${isSelected ? 'text-white' : 'text-[#484848]'}`}
+                      className={`box-border flex flex-col justify-center items-center p-[10px_16px] gap-[10px] w-[112px] h-[68px] rounded-[20px] transition-all duration-200 select-none shadow-[0px_1px_2px_rgba(0,0,0,0.05)] cursor-pointer hover:scale-[1.03] active:scale-[0.97] text-[#484848]`}
                       style={
                         isSelected
                           ? {
@@ -174,7 +174,7 @@ export default function App() {
                       <div className="w-[22px] h-[22px] flex items-center justify-center transition-transform duration-200 group-hover:scale-110">
                         {role.icon}
                       </div>
-                      <span className={`w-full text-[11px] font-bold leading-[14px] text-center truncate ${isSelected ? 'text-white' : 'text-[#484848]'}`}>
+                      <span className={`w-full text-[11px] font-bold leading-[14px] text-center truncate text-[#484848]`}>
                         {role.label}
                       </span>
                     </button>
