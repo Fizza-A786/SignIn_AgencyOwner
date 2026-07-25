@@ -3,7 +3,7 @@ import logo from './assets/logo.png';
 import agencyOwnerImage from './assets/agency owner.png';
 
 export default function App() {
-  const [selectedRole, setSelectedRole] = useState('client');
+  const [selectedRole, setSelectedRole] = useState('affiliate');
   const [showPassword, setShowPassword] = useState(false);
   const [showConfirmPassword, setShowConfirmPassword] = useState(false);
   const [agreeTerms, setAgreeTerms] = useState(false);
@@ -361,10 +361,9 @@ export default function App() {
         <img 
           src={agencyOwnerImage} 
           alt="DaitchPro Workspace" 
-          className="w-full h-full object-cover"
+          className="w-full h-full object-contain"
         />
       </div>
     </div>
   );
 }
-
