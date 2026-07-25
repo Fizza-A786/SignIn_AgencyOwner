@@ -361,7 +361,7 @@ export default function App() {
         <img 
           src={agencyOwnerImage} 
           alt="DaitchPro Workspace" 
-          className="w-full h-full object-contain"
+          className="w-full h-full object-cover"
         />
       </div>
     </div>
